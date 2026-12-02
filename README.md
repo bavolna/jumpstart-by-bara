@@ -17,6 +17,18 @@ jednom místě a nové verze k vám dorazí bez stahování souborů.
 Svá nastavení (oslovení, složky, styl titulků) si skilly zapisují k vám do
 počítače, ne do repa. Aktualizace skillu vám je proto nepřepíše.
 
+## Začněte tady: první nastavení
+
+Máte Clauda nový, bez instrukcí? Napište mu do nové konverzace (v desktopové
+appce v záložce Code, nebo na claude.ai):
+
+> Přečti si soubor https://github.com/bavolna/jumpstart-by-bara/blob/main/nastaveni/START.md a proveď mě prvním nastavením.
+
+Claude se vás zeptá, jak vás oslovovat a k čemu ho chcete používat, sepíše s vámi
+**instrukce** (pravidla, podle kterých s vámi bude mluvit a pracovat) a ukáže
+vám, kam je v nastavení claude.ai vložit. Na počítači vám připraví i složky
+a nakonec s vámi přidá skilly níž.
+
 ## Jak si skilly přidat
 
 Stačí to udělat jednou. Potřebujete účet na claude.ai s tarifem, který umí

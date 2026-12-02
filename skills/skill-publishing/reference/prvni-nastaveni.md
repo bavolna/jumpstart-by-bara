@@ -56,8 +56,10 @@ Výstup toho okna nečti. Po „hotovo“ spusť `gh auth status` a `gh auth set
 
 ## Krok 3: Repo na skilly
 
-Zeptej se, ve které složce má repo na počítači ležet (nabídni třeba
-`Dokumenty\Claude`). Nic nezakládej naslepo. Složka repa: `<složka>\<jméno>-claude-skills`.
+Repo patří do datové složky Clauda (proměnná `CLAUDE_DATA`, viz
+`nastaveni/slozky-na-pocitaci.md` v repu Jumpstart by Bara). Když není nastavená,
+zeptej se, ve které složce má repo ležet; ne do složky synchronizované přes
+OneDrive (často Dokumenty). Nic nezakládej naslepo. Složka repa: `<složka>\<jméno>-claude-skills`.
 
 ```powershell
 gh repo view <jméno>-claude-skills; $LASTEXITCODE
@@ -97,8 +99,8 @@ Vysvětli dvě cesty a nech člověka vybrat:
   v desktopové appce klikne **Check for updates**).
   Postup je v `marketplace.md`, část „Vlastní repo jako marketplace“.
 
-Řekni jednou větou, že Claude sám do appky nahrávat nemůže, protože k nastavení
-appky nemá přístup.
+Řekni jednou větou, že do appky nahrává vždy člověk; Claude v nastavení appky
+klikat nesmí, ani přes prohlížeč.
 
 ## Krok 5: Zapsat nastavení
 

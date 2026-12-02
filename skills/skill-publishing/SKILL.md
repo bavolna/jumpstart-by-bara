@@ -293,6 +293,10 @@ ať dá vědět autorce (Issues v repu `bavolna/jumpstart-by-bara` na GitHubu).
 
 ## Historie
 
+- **v2.1** (2. 12. 2026) — první nastavení zakládá repo se skilly v datové složce
+  Clauda (`CLAUDE_DATA`), ne v Dokumentech. 🔎 2 kola review (spolu se složkou
+  `nastaveni/`), čisté druhé. Opravilo: zákaz klikat v nastavení claude.ai jako
+  pravidlo, ne jako fakt.
 - **v2.0** (2. 12. 2026) — veřejná verze pro Jumpstart by Bara: nastavení
   v `~/.claude/CLAUDE.md` místo v kopii skillu, porovnání s appkou před úpravou,
   do appky buď zip (nahraje člověk), nebo marketplace z repa, Notion jen volitelně.
