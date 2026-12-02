@@ -1,0 +1,51 @@
+{
+  "_popis": "Výchozí vzhled a parametry reelů. Spec může cokoli přepsat klíčem \"styl\" se stejnou strukturou (stačí měněné položky). Barvy #RRGGBB, průhlednost 0 = plné, 1 = neviditelné. Hodnoty jsou neutrální výchozí; vlastní vzhled se ladí podle recepty/styl-titulku.md.",
+  "titulky": {
+    "font": "Segoe UI Black",
+    "velikost": 86,
+    "barva": "#FFFFFF",
+    "obrys_barva": "#000000",
+    "obrys": 6,
+    "stin": 2,
+    "od_spodu": 600,
+    "okraj": 70,
+    "mluvene_slovo_barva": "#FFD54A",
+    "zvyraznene_slovo_barva": "#FF6B5A",
+    "max_znaku": 16,
+    "max_slov": 3,
+    "velka_pismena": false
+  },
+  "hook": {
+    "font": "Segoe UI Black",
+    "velikost": 60,
+    "velikost_pointy": 86,
+    "barva": "#FFFFFF",
+    "pozadi": "#000000",
+    "pozadi_pruhlednost": 0,
+    "od_vrchu": 230,
+    "okraj": 80
+  },
+  "strih": {
+    "_popis": "Ticho pod ticho_db delší než ticho_min_s se zkrátí na ticho_ponechat_s. -44 dB sedí na řečníka, který ztišuje konce vět na -35 až -43 dB; u každého nového řečníka ověřit (reference/pasti.md, Hranice střihu). konec_s = kolik nechat za posledním slovem reelu (spec ho může přepsat klíčem konec_s).",
+    "ticho_db": -44,
+    "ticho_min_s": 0.30,
+    "ticho_ponechat_s": 0.20,
+    "konec_s": 0.7
+  },
+  "rozlozeni": {
+    "_popis": "Výchozí hodnoty podle rozložení (přes výchozí styl, spec je přepíše dál). vyska = výřez 9:16 podle obličeje, záznam 1080p a víc. ctverec = záznam na šířku pod 1080p: čtverec kolem očí uprostřed, za ním rozmazaný tentýž záběr, titulky pod bradou, háček nad čtvercem.",
+    "ctverec": {
+      "titulky": {"od_spodu": 475},
+      "hook": {"od_vrchu": 190},
+      "strih": {"konec_s": 0.8}
+    }
+  },
+  "vystup": {
+    "sirka": 1080,
+    "vyska": 1920,
+    "crf": 20,
+    "hlasitost_lufs": -14
+  },
+  "whisper_jazyk": "cs",
+  "whisper_prompt": ""
+}

@@ -12,7 +12,45 @@
       "description": "Vydávání vlastních skillů: kontrola SKILL.md, nezávislé review, uložení verze na GitHub a cesta do appky (zip nebo marketplace).",
       "source": "./skills/skill-publishing",
       "strict": false,
-      "skills": ["./"]
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "notion-mozek",
+      "description": "Pravidla pro mozek v Notionu: co kam patří, projekty, log práce, dokumentace nástrojů a bezpečný zápis.",
+      "source": "./skills/notion-mozek",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "nastroje",
+      "description": "Kudy se Claude dostane na aplikaci nebo web: konektor, Composio, Make, přímé API nebo prohlížeč, a napojení nového nástroje.",
+      "source": "./skills/nastroje",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "deleguj-ai",
+      "description": "Předání čtení dlouhých textů a rešerší Gemini přes příkazovou řádku, aby Claude šetřil limit; s ověřením výsledku.",
+      "source": "./skills/deleguj-ai",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "video-editor",
+      "description": "Střih videa na počítači s Windows: reels 9:16 s titulky z dlouhého záznamu a sestřihy ze záběrů.",
+      "source": "./skills/video-editor",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     }
   ]
 }

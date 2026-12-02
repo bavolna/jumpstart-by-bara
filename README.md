@@ -9,6 +9,13 @@ jednom místě a nové verze k vám dorazí bez stahování souborů.
 | Skill | K čemu je |
 |---|---|
 | `skill-publishing` | Pomůže vám vydávat vlastní skilly: zkontroluje je, nechá je nezávisle projít, uloží verzi na váš GitHub a dostane je do appky. |
+| `notion-mozek` | Pravidla pro váš „mozek“ v Notionu: co kam patří, projekty, záznam práce, dokumentace nástrojů. |
+| `nastroje` | Jak se Claude dostane k aplikaci nebo webu, se kterým pracujete, a jak napojit nový nástroj. |
+| `deleguj-ai` | Dlouhé texty a rešerše předá Claude umělé inteligenci Gemini, aby šetřil svůj limit, a výsledek zkontroluje. |
+| `video-editor` | Střih videa na počítači s Windows: krátká videa na výšku s titulky a sestřihy ze záběrů. |
+
+Svá nastavení (oslovení, složky, styl titulků) si skilly zapisují k vám do
+počítače, ne do repa. Aktualizace skillu vám je proto nepřepíše.
 
 ## Jak si skilly přidat
 
@@ -39,8 +46,8 @@ Když se appka zeptá na připojení GitHubu, připojte ho.
 ## Jak skill použít
 
 Napište Claudovi obyčejnou větou, co chcete, třeba „zkontroluj mi skill“ nebo
-„ulož skill“. Claude si skill najde sám. Celé jméno skillu je
-`skill-publishing:skill-publishing`.
+„ulož skill“. Claude si skill najde sám. Celé jméno skillu je dvakrát jeho
+název s dvojtečkou, třeba `skill-publishing:skill-publishing`.
 
 ## Nová verze
 

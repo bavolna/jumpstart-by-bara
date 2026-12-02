@@ -1,0 +1,1 @@
+{"permissions":{"allow":["read_url(*)","execute_url(*)","search_web","read_file(*)"],"deny":["command(*)","write_file(*)","read_file(<PROFIL>\\)","read_file(<TAJNE>\\)","read_file(<PRACOVNI_SLOZKA>\\.claude\\)","read_file(<SDILENE_NASTAVENI>\\)"]}}
