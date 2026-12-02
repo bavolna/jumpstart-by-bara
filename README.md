@@ -1,0 +1,54 @@
+# Jumpstart by Bara
+
+Hotové skilly pro Clauda, které si přidáte do své Claude appky. Skill je návod,
+podle kterého Claude dělá určitou práci pořád stejně dobře. Tady je najdete na
+jednom místě a nové verze k vám dorazí bez stahování souborů.
+
+## Co tu je
+
+| Skill | K čemu je |
+|---|---|
+| `skill-publishing` | Pomůže vám vydávat vlastní skilly: zkontroluje je, nechá je nezávisle projít, uloží verzi na váš GitHub a dostane je do appky. |
+
+## Jak si skilly přidat
+
+Stačí to udělat jednou. Potřebujete účet na claude.ai s tarifem, který umí
+pluginy a skilly. Na webu a v desktopové appce se to dělá **zvlášť**, každé
+místo má svůj seznam.
+
+### Na webu (claude.ai)
+
+1. Otevřete [claude.ai](https://claude.ai) a v levém menu klikněte na **Plugins**.
+   (Ve starším rozhraní je to **Customize → Plugins**.)
+2. Vpravo nahoře klikněte na **Add** a vyberte **Add marketplace**.
+3. Do pole napište `bavolna/jumpstart-by-bara`.
+4. Zapněte přepínač **Sync automatically** (nové verze by pak měly chodit samy)
+   a potvrďte tlačítkem **Sync**.
+5. Ukáže se seznam skillů. U každého, který chcete, klikněte na **Add**.
+6. Otevřete novou konverzaci a skill vyzkoušejte.
+
+Když se appka zeptá na připojení GitHubu, připojte ho.
+
+### V desktopové appce Claude
+
+1. Otevřete **Plugins** (nebo **Customize → Plugins**).
+2. Klikněte na **Add** → **Add marketplace** a napište `bavolna/jumpstart-by-bara`.
+3. U každého skillu, který chcete, klikněte na **Add to this computer**.
+4. Otevřete novou konverzaci.
+
+## Jak skill použít
+
+Napište Claudovi obyčejnou větou, co chcete, třeba „zkontroluj mi skill“ nebo
+„ulož skill“. Claude si skill najde sám. Celé jméno skillu je
+`skill-publishing:skill-publishing`.
+
+## Nová verze
+
+- **Na webu** se zapnutým Sync automatically by měla přijít sama.
+- **V desktopové appce** otevřete **Plugins**, u marketplace Jumpstart by Bara
+  otevřete menu a klikněte na **Check for updates**.
+- Novou verzi uvidíte v nové konverzaci.
+
+## Co tu nenajdete
+
+Repo je veřejné. Nejsou v něm žádná hesla, přístupy ani osobní údaje.

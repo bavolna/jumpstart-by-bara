@@ -1,0 +1,18 @@
+{
+  "name": "jumpstart-by-bara",
+  "owner": {
+    "name": "Jumpstart by Bara"
+  },
+  "metadata": {
+    "description": "Veřejné skilly pro Clauda od Jumpstart by Bara. Každý skill je samostatný plugin, zdrojem je složka skills/<název>."
+  },
+  "plugins": [
+    {
+      "name": "skill-publishing",
+      "description": "Vydávání vlastních skillů: kontrola SKILL.md, nezávislé review, uložení verze na GitHub a cesta do appky (zip nebo marketplace).",
+      "source": "./skills/skill-publishing",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
