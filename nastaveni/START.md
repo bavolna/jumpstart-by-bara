@@ -7,7 +7,9 @@ zatím nemá žádné instrukce. Na konci má člověk:
    pro Code na počítači (`instrukce-pro-clauda.md`).
 2. **Složky na počítači**, pokud používá desktopovou appku (`slozky-na-pocitaci.md`).
 3. **Pravidla paměti** (`pamet-pravidla.md`).
-4. **Skilly z Jumpstart by Bara** přidané jako marketplace (README v kořeni repa).
+4. **Mozek v Notionu**, kam Claude zapisuje projekty, know-how a co se udělalo
+   (skill `notion-mozek`, sekce 2).
+5. **Skilly z Jumpstart by Bara** přidané jako marketplace (README v kořeni repa).
 
 Soubory čteš z veřejného repa `bavolna/jumpstart-by-bara`, složka `nastaveni/`:
 konektorem GitHub, nebo z adresy
@@ -32,8 +34,9 @@ konektorem GitHub, nebo z adresy
 ## Kde zrovna běžíš
 
 - **Desktopová appka, záložka Code** (máš terminál a disk): uděláš všechno.
-- **Chat v prohlížeči nebo na mobilu:** sepíšeš instrukce a provedeš člověka
-  jejich vložením a přidáním marketplace na webu. Složky a globální pravidla pro Code počkají na počítač.
+- **Chat v prohlížeči nebo na mobilu:** založíš mozek v Notionu (máš-li Notion
+  konektor), sepíšeš instrukce a provedeš člověka jejich vložením a přidáním
+  marketplace na webu. Složky a globální pravidla pro Code počkají na počítač.
   Řekni to člověku hned na začátku.
 
 ## Postup
@@ -43,16 +46,23 @@ konektorem GitHub, nebo z adresy
      mluvit o sobě)
    - Čím se zabýváš a k čemu chceš Clauda hlavně používat?
    - Na jakých zařízeních Clauda používáš? (počítač s appkou, prohlížeč, mobil)
+   - Máš účet v Notionu?
    - Jen u počítače: kde bude Claudova datová složka? (`slozky-na-pocitaci.md`, krok 1)
 2. **Složky** podle `slozky-na-pocitaci.md` (jen počítač).
-3. **Instrukce** podle `instrukce-pro-clauda.md`: sepsat s člověkem, provést ho
+3. **Mozek v Notionu** podle sekce 2 skillu `notion-mozek`. Skill ještě nemusí být
+   přidaný, přečti si ho z repa:
+   `https://raw.githubusercontent.com/bavolna/jumpstart-by-bara/main/skills/notion-mozek/SKILL.md`. Neptej se, jestli
+   mozek chce: vysvětli, proč je důležitý, a domluvte se na názvu. Název a odkazy
+   dej rovnou do návrhu instrukcí (další krok). Když člověk Notion nemá, vysvětli,
+   k čemu mozek je; účet si založí sám a mozek dokončíte potom („založ mi mozek“).
+4. **Instrukce** podle `instrukce-pro-clauda.md`: sepsat s člověkem, provést ho
    vložením na claude.ai, uložit pro Code.
-4. **Paměť:** podle `pamet-pravidla.md` řekni člověku jednou větou, jak s pamětí
+5. **Paměť:** podle `pamet-pravidla.md` řekni člověku jednou větou, jak s pamětí
    zacházíš, a pravidla dodržuj. Člověk zkontroluje v nastavení claude.ai
    (Settings), že má paměť zapnutou. Když volbu nenajde, zeptej se, co vidí.
-5. **Skilly:** proveď člověka přidáním marketplace podle README v kořeni repa
+6. **Skilly:** proveď člověka přidáním marketplace podle README v kořeni repa
    (na webu i v desktopové appce zvlášť).
-6. **Zkouška:** člověk otevře novou konverzaci a napíše „ahoj, kdo jsem?“. Claude
+7. **Zkouška:** člověk otevře novou konverzaci a napíše „ahoj, kdo jsem?“. Claude
    ho osloví správně a ví, jak s ním mluvit. Na počítači navíc ví, kde je pracovní
    složka.
 

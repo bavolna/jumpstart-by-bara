@@ -16,7 +16,7 @@ skládka. Tyhle zásady nastav hned na prvním sezení a řekni je člověku jed
 
 - Hesla, tokeny, klíče, adresy webhooků. Nikdy.
 - Co je zapsané jinde (ve skillu, v Notionu, v historii repa). Do paměti jen odkaz.
-- Stav jednoho úkolu a shrnutí hotové práce. To patří do Logu práce, pokud ho člověk v Notionu má.
+- Stav jednoho úkolu a shrnutí hotové práce. To patří do logu práce v mozku v Notionu, pokud ho člověk má.
 - Osobní údaje cizích lidí, pokud nejsou nutné k práci.
 
 ## Jak ji vést

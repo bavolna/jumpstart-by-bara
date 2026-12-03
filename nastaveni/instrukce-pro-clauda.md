@@ -56,11 +56,15 @@ Obě místa musí říkat totéž. Když se instrukce později mění, mění se
 - Když píšu z mobilu, nesedím u počítače: nic mi tam neotvírej.
 
 ## Notion = mozek
-<!-- Tenhle oddíl jen když člověk už má v Notionu mozek „AI Command Center“
-     (skill notion-mozek). Jinak ho vynech. -->
+<!-- Tenhle oddíl jen když člověk má v Notionu mozek (skill notion-mozek,
+     sekce 2 říká, jak ho založit). Název si volí člověk, řádky níž vyplň
+     skutečnými názvy a odkazy. Bez mozku oddíl vynech. -->
+- Mozek: <název kořene>, <odkaz>
+- Projekty: <název>, <odkaz> · Log práce: <název>, <odkaz>
+- Dokumentace nástrojů: <název>, <odkaz> · Osobní: <název>, <odkaz>
 - Notion je místo, kde je zapsané, co platí. Na začátku větší práce se podívej,
   co k tématu už v mozku je (skill notion-mozek).
-- Na konci větší práce zapiš krátký záznam do Logu práce.
+- Na konci větší práce zapiš krátký záznam do logu práce.
 
 ## Skilly
 - Skilly z Jumpstart by Bara mám přidané jako marketplace a aktualizují se z repa.

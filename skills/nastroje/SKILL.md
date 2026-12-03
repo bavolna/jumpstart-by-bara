@@ -8,8 +8,10 @@ description: "Kudy se Claude dostane na aplikaci nebo web, se kterým člověk p
 Tenhle skill rozhoduje, **kudy** se dostaneš na aplikaci nebo web, a provede
 napojením nového nástroje. Co se s daty pak dělá, řeší jiné skilly.
 
-Než cokoli napojuješ, podívej se do Notion databáze **Pluginy a nástroje –
-dokumentace**, jestli nástroj už kartu nemá. Když má, jdi cestou, která je na ní.
+Než cokoli napojuješ, podívej se do **dokumentace nástrojů** v mozku člověka
+(databáze v Notionu; název a odkaz má v instrukcích, oddíl „Notion = mozek“, viz
+skill `notion-mozek`), jestli nástroj už kartu nemá. Když má, jdi cestou, která je na ní.
+Když člověk mozek ještě nemá, tenhle krok přeskoč (mozek se založí až po napojení, sekce 7).
 
 ## 1. Pořadí cest
 
@@ -108,8 +110,10 @@ operací (spuštění, volání API, odpověď).
 
 ## 7. Karta nástroje v Notionu
 
-Do databáze **Pluginy a nástroje – dokumentace**, `Typ` = Nástroj, název = název
-aplikace, jak ji člověk zná. Do těla:
+Do **dokumentace nástrojů** v mozku (najdeš ji podle instrukcí člověka, viz
+`notion-mozek`), `Typ` = Nástroj, název = název aplikace, jak ji člověk zná.
+Když člověk mozek ještě nemá, napojení dokonči, pak mozek založ podle skillu
+`notion-mozek` (sekce 2) a kartu zapiš tam. Do těla:
 
 - kudy se na nástroj chodí (cesta ze sekce 1, název připojení nebo scénáře; nikdy adresa webhooku),
 - co přes něj umíš číst a co zapisovat,
@@ -136,6 +140,7 @@ aplikace, jak ji člověk zná. Do těla:
 
 ## Historie
 
+- **v1.3** (3. 12. 2026) — dokumentace nástrojů se hledá podle instrukcí člověka, ne podle pevného názvu; když mozek není, založí se podle `notion-mozek`.
 - **v1.2** (2. 12. 2026) — veřejná verze pro Jumpstart by Bara: vysvětlená datová složka pro klíče.
   🔎 3 kola review (společně pro čtyři převzaté skilly), čisté třetí. Opravilo: pokyny k zápisu do souborů skillu (pasti, skript, zdroje, styl) přesměrované do CLAUDE.md člověka a jeho složky nástrojů.
 - **v1.1** (28. 11. 2026) — složka na klíče je v datové složce, kterou určil člověk, ne na pevné cestě.
