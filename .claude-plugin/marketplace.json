@@ -51,6 +51,15 @@
       "skills": [
         "./"
       ]
+    },
+    {
+      "name": "english-practice",
+      "description": "Učitel angličtiny v chatu a hlasovém režimu: konverzace s opravami, cvičení z vlastních chyb a zápis lekcí do Notionu, Google dokumentu nebo jen do paměti.",
+      "source": "./skills/english-practice",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
     }
   ]
 }

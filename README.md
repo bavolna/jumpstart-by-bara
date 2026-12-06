@@ -13,9 +13,11 @@ jednom místě a nové verze k vám dorazí bez stahování souborů.
 | `nastroje` | Jak se Claude dostane k aplikaci nebo webu, se kterým pracujete, a jak napojit nový nástroj. |
 | `deleguj-ai` | Dlouhé texty a rešerše předá Claude umělé inteligenci Gemini, aby šetřil svůj limit, a výsledek zkontroluje. |
 | `video-editor` | Střih videa na počítači s Windows: krátká videa na výšku s titulky a sestřihy ze záběrů. |
+| `english-practice` | Učitel angličtiny: povídáte si s Claudem (i hlasem), on opravuje, dělá cvičení z vašich chyb a lekce zapisuje do Notionu, Google dokumentu nebo jen do paměti. |
 
 Svá nastavení (oslovení, složky, styl titulků) si skilly zapisují k vám do
-počítače, ne do repa. Aktualizace skillu vám je proto nepřepíše.
+počítače nebo do Claudovy paměti, ne do repa. Aktualizace skillu vám je proto
+nepřepíše.
 
 ## Začněte tady: první nastavení
 
